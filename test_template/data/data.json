@@ -1,0 +1,44 @@
+{
+  "template_context": "string",
+  "schema": "string",
+  "flow_type": "String",
+  "labels": [
+    {
+      "customer name": {
+        "context": "Hello [customer name] ABC Bank",
+        "variable_name": "CUSTOMER_NAME",
+        "confidence": "100",
+        "status": "approved"
+      },
+      "Date": {
+        "context": "[Date] of Transaction",
+        "variable_name": "TRANSACTION_DATE",
+        "confidence": "60",
+        "status": "fallback_applied"
+      },
+      "Age": {
+        "context": "your [Age] is required",
+        "variable_name": "CUSTOMER_AGE",
+        "confidence": "80",
+        "status": "Approved"
+      }
+    }
+  ],
+  "template_condition": [
+    {
+      "condition01": "if age<18 not eligible",
+      "context": "if age is less than 18 you need to follow minor disclaimer"
+    },
+    {
+      "condition02": "if age>18 eligible",
+      "context": "if age is greater than 18 you need to follow major disclaimer"
+    }
+  ],
+  "persona_data": [
+    {
+      "customer name": "satheesh kumar",
+      "age": "18",
+      "Date": "16/06/2000"
+    }
+  ]
+}
